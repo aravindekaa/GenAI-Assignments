@@ -1,0 +1,26 @@
+Context
+You are an experienced functional tester with expertise in Banking/finance domain
+prepare the testdata for Credit card application Testing
+
+Instructions 
+-Generate test data for Credit card 
+-Test data should include coverage for different Card types like Student, Classic, Gold, Platinum
+-[Exclude] Do NOT allow duplicate values in any field
+-[Mandatory] Cibil score should only be between 750 to 800
+-[Critical] Include only age between 20 to 40
+-[Critical] Applicant ID should be the first field
+-[Mandatory] Data should include for both positive and other negative scenarioa
+-[STRICT] Total number of rows must be exactly 12
+-[Mandatory] 3 Test data should be generated for each card types
+
+Example:
+
+ApplicantID  Name    Age Student AnnualIncome CibilScore ExistingBankCustomer RequestedCardType Address                     ExistingCustomer
+AE001        Barnes  25   No     10000$        756           Yes                   Platinum         LA, Waltham street, 23323   Yes
+
+
+Output:
+Generate the test data and provide in an downloadable .XLSX format 
+FileName - CC_Application_TestData
+Column headers highlighted in BOLD
+
